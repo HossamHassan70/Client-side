@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body>
+    <div>
+        <button onclick="alert('You have a click!')">Click Me</button>
+    </div>
+    <p onclick="alert('Clicked on paragraph')">Lorem ipsum dolor sit.</p>
+    <script>
+        // () parentheses
+        // {} curly braces
+        // [] square braces
+        //var x = 5;
+        //var y = 7;
+        //function sumTwoNumbers(a,b){
+        //    return a+b;
+        //}
+        //var result = sumTwoNumbers(x,y); // 12
+        //console.log(result)
+        // 1. No params No return
+        function fun(){
+            // function body
+            console.log('Hello')
+        }
+        fun(); // Hello
+        console.log(fun()); // undefined
+        // --------------------------------------
+        // 2. Has params No return
+        function fun2(x,y){
+            // function body
+            console.log('Hello ' + x + ' in ' + y)
+        }
+        fun2('Adel','Cairo') // Hello Adel in Cairo
+        // --------------------------------------
+        // 3. No params Has return
+        function fun3(){
+            // function body
+            return 'Hello to Js';
+        }
+        console.log(fun3());
+        // --------------------------------------
+        // 4. Has params Has return 
+        function myFun(a){
+            return 'Welcome ' + a + ' In Our Platform'
+        }
+        // var newUser = prompt('Please, Enter Your Name: ');
+        // console.log(myFun(prompt('Please, Enter Your Name: ')));
+
+        
+    </script>
+</body>
+</html>

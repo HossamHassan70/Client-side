@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scope</title>
+</head>
+<body>
+    <script>
+        let x = 5; // global variable 
+
+        function muFun(){
+            // var y;
+            console.log(x); // 5
+            // console.log(y); // ReferenceError: Cannot access 'y' before initialization
+            let y = 10; // local variable
+        }
+        muFun()
+        console.log(x); // 5
+        // console.log(y); // ReferenceError: y is not defined
+        
+    </script>
+</body>
+</html>
